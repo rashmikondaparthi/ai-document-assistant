@@ -1,0 +1,5 @@
+/* Application-wide defaults are defined in App.css. */
+html, body, #root {
+  min-height: 100%;
+  margin: 0;
+}
